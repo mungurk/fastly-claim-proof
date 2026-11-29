@@ -1,0 +1,4 @@
+Subdomain takeover claim proof for a bug bounty report.
+Researcher handle: mungurk
+Claim token: 2bb2dbdcc774fcff1f15aa9444b8a987
+This file is the only content served by this claim and will be removed after the report is resolved.
